@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>LLM Assignment Summary</title>
+</head>
+<body>
+<h1>LLM Assignment Summary</h1>
+
+<p>
+I improved the baseline model by tuning the learning rate while keeping the
+model within the assignment constraints.
+</p>
+
+<ul>
+<li>Baseline BPB: 2.3718</li>
+<li>AdamW: 2.3723 (rejected)</li>
+<li>Learning Rate 0.001: 2.2725</li>
+<li>Learning Rate 0.0008: 2.2504</li>
+<li><b>Learning Rate 0.0007: 2.2403 (Best)</b></li>
+</ul>
+
+<p>
+Final model uses learning rate 0.0007 and achieves the best BPB among all experiments.
+</p>
+
+</body>
+</html>
